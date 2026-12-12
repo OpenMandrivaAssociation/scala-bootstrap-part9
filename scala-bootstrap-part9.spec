@@ -11,7 +11,6 @@ Patch0:		scala-bootstrap-part9-stop.patch
 BuildArch:	noarch
 BuildRequires:	scala-bootstrap-part9a = 1
 BuildRequires:	java-1.8.0-openjdk-devel
-BuildRequires:	clang
 BuildRequires:	git-core
 BuildRequires:	make
 BuildRequires:	python
